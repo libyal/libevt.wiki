@@ -2,14 +2,12 @@ libevt is a library to access the Windows Event Log (EVT) format.
 
 Project information:
 
+
 * Status: alpha
 * Licence: LGPLv3+
 
-Work in progress:
-
-* Python 3 support
-
 Planned:
+
 
 * Multi-threading support
 
