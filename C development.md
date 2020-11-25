@@ -6,7 +6,7 @@ Most of the API functions return 1 if successful or -1 on error.
 
 The close function is an exception since it returns 0 if successful or -1 on error.
 
-More details about the return values for each API function can be found in [libevt.h](https://github.com/libyal/libevt/blob/master/include/libevt.h.in)
+More details about the return values for each API function can be found in [libevt.h](https://github.com/libyal/libevt/blob/main/include/libevt.h.in)
 
 # Examples
 
