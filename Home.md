@@ -9,5 +9,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libevt/wiki/Building)
 * [Downloads](https://github.com/libyal/libevt/releases)
-* [Documentation](https://github.com/libyal/libevt/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libevt/tree/main/documentation)
 
